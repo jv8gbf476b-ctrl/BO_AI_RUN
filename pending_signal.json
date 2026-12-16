@@ -1,11 +1,11 @@
 {
-  "id": "20261215_1600",
-  "entry_time": "2026-12-15T07:00:00+00:00",
-  "entry_time_jst": "2026-12-15T16:00:00+09:00",
-  "entry_close": 161.8470001220703,
-  "signal": "HIGH",
-  "up_prob": 0.78629,
-  "down_prob": 0.21371,
-  "confidence": 0.78629,
-  "delay_minutes": 60
+  "id": "20261216_1200",
+  "entry_time": "2026-12-16T03:00:00+00:00",
+  "entry_time_jst": "2026-12-16T12:00:00+09:00",
+  "entry_close": 161.91799926757812,
+  "signal": "SKIP",
+  "up_prob": 0.485606,
+  "down_prob": 0.514394,
+  "confidence": 0.514394,
+  "delay_minutes": 35
 }
